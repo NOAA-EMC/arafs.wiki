@@ -1,5 +1,5 @@
-Welcome to the arafs wiki!
+# **Welcome to the arafs wiki!**
 
-How to use the workflow to run a test
+## How to use the workflow to run a test
 
 
